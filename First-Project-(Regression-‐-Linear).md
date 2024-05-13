@@ -1,0 +1,59 @@
+### 항공편 가격 예측
+- 항공의 특성을 회귀분석하여, 항공편의 가격을 예측한다. (선형)
+
+1) airline: 항공사 이름. 6개의 서로 다른 항공사가 있는 범주형  
+2) flight: 비행기의 항공편 코드에 관한 정보를 저장. 범주형  
+3) Source City: 항공편이 이륙하는 도시. 6개의 도시를 갖는 범주형  
+4) Departure Time: 시간대를 그룹화하여 생성된 범주형. 출발 시간에 대한 정보를 저장. 6개의 고유한 시간 라벨.  
+5) departure_time: 출발지와 목적지 도시 사이의 정류장 수를 저장하는 3개의 고유한 값을 갖는 범주형.  
+6) Arrival Time: 시간 간격을 그룹화하여 생성된 범주형. 6개의 고유한 시간 레이블. 도착 시간에 대한 정보.  
+7) destination_city: 항공편이 착륙할 도시. 6개의 도시를 갖는 범주형.  
+8) class: 좌석 클래스에 대한 정보를 포함하는 범주형. bussiness / economy  
+9) duration: 도시간 이동에 소요되는 전체 시간을 시간 단위로 표시하는 연속형 변수  
+10) days_left: 예약일 - 여행일  
+11) price: 티켓 가격  
+
+#### 🆕 [1 Cycle]
+- Linear Regression으로 훈련 진행
+- train 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/43a51ff5-2bf4-4026-ad2f-b30d32c998d4">
+
+- test 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/10c1db70-0c9a-4d4d-be7b-c5c4d19289cb">
+
+- 훈련 데이터세트의 MSE평균: 48209104.80567177
+- 테스트 데이터세트의 MSE평균: 48217849.11845022
+
+#### 📍 MSE 수치가 너무 크고, 훈련 데이터와 테스트 데이터의 MSE 수치 차이가 큰 것을 보아, 과적합이 발생했을 가능성이 높아보인다.   
+다음 cycle에서 이상치 제거 및 타겟 데이터의 분포 확인을 통한 전처리를 다시 하고자 한다.
+
+---
+
+### 🆕 [2 Cycle: 데이터 전처리 다시]
+1. 라벨인코딩 (feature: class, departure_time, arrival_time, stop) 진행
+2. 불필요한 feature삭제 (flight, destination_city, source_city)
+3. 원핫 인코딩 (feature: airline)
+
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0c59de9a-7597-4b51-8132-ebe3093b7455">
+
+
+4. 이상치 제거 및 타겟 데이터에 로그 적용
+
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0b7cd5fd-a78d-4386-9db6-7fc4dd89066f"><img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/1fd0f3ae-6633-4f98-8670-83eefaf8df36">
+
+- 교차 검증을 통한 R2
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0881dd1d-b6ea-43d3-8d89-57c5eed35007">
+
+- Linear Regression으로 훈련 진행
+- train 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프
+   - MSE: 0.1143, RMSE: 0.3380, MSLE: 0.0012, RMSLE: 0.0342, R2: 0.9003
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/e403552c-5515-448e-85ec-1d37284ea578">
+
+- test 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프
+   - MSE: 0.1148, RMSE: 0.3388, MSLE: 0.0012, RMSLE: 0.0343, R2: 0.8997
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/ffa2e597-c930-43a5-beba-f61e92e08c4b">
+
+- 훈련 데이터세트의 MSE평균: 0.11426600318016386
+- 테스트 데이터세트의 MSE평균: 0.11480501124997729
+
+#### 📍 여러 데이터 전처리를 한 뒤, 다시 훈련을 진행한 결과 MSE값의 차이가 많이 줄어든 것을 볼 수 있었다. 즉, 과적합이 많이 해소된 결과를 얻을 수 있었다.
