@@ -13,7 +13,7 @@
 10) days_left: 예약일 - 여행일  
 11) price: 티켓 가격  
 
-#### 🆕 [1 Cycle]
+### 🆕 [1 Cycle]
 - Linear Regression으로 훈련 진행
 - train 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/43a51ff5-2bf4-4026-ad2f-b30d32c998d4">
