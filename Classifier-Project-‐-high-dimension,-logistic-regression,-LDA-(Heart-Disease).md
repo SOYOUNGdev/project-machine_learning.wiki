@@ -20,7 +20,7 @@
 
 ---
 
-#### 🆕 [1 Cycle]
+### 🆕 [1 Cycle]
 
 1. 데이터 전처리
 - 불필요한 feature 삭제
@@ -33,7 +33,7 @@
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/81027d3e-bdf7-4f04-beb5-67a1b23d0518">
 
 - 임계치 조정 전, 정밀도/재현율 그래프 확인
-<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/e8065254-a0cb-43c0-b020-f95e13d1f316">
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/e8065254-a0cb-43c0-b020-f95e13d1f316" width="600px;">
 
 - 가장 적절한 임계치 확인 
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/ed79f008-e201-46a6-bd2d-00c64af9064c">  
@@ -56,7 +56,7 @@
 
 ---
 
-#### 🆕 [2 Cycle: 타겟데이터 오버 샘플링]
+### 🆕 [2 Cycle: 타겟데이터 오버 샘플링]
 
 1. 첫번째 사이클과 같은 데이터 전처리 + 오버 샘플링  
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/bee2c10b-2eb3-4a7c-8384-7100ca8cb7ff"><img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/845b61ed-61a7-4106-a59e-7d7c82e65362" width="350px">
@@ -79,7 +79,7 @@ False Negative (FN): 모델이 심장병을 정상으로 잘못 분류한 경우
 >> 👉 error II이 error I보다 훨씬 나쁘다! 따라서, Threshold(임계치)를 낮춰 재현율(Recall)을 높이는 것이 적합하다.
 
 3. 임계치 조정 전, 임계치에 따른 정밀도/재현율 그래프 확인  
-<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/c034d268-f0a6-412d-9c8c-5d75e301c18c"> 
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/c034d268-f0a6-412d-9c8c-5d75e301c18c" width="600px"> 
 
 4. 가장 적절한 임계값 찾기  
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/bd1ce897-dd32-44d6-be1f-0a65bcbdbb1a">
@@ -103,7 +103,7 @@ False Negative (FN): 모델이 심장병을 정상으로 잘못 분류한 경우
 
 ---
 
-#### 🆕 [3 Cycle: 타겟 데이터 언더 샘플링]
+### 🆕 [3 Cycle: 타겟 데이터 언더 샘플링]
 
 1. 첫번째 사이클과 같은 데이터 전처리 + 타겟 데이터 언더 샘플링
 2. LDA 차원 축소 진행, 파이프라인 구축하여 훈련 진행 후 결과 확인  
