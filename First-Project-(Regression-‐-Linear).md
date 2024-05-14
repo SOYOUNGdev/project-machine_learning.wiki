@@ -34,7 +34,7 @@
 2. 불필요한 feature삭제 (flight, destination_city, source_city)
 3. 원핫 인코딩 (feature: airline)
 
-<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0c59de9a-7597-4b51-8132-ebe3093b7455">
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/c1515a95-4768-4aab-9371-fbf84e642d94">
 
 
 4. 이상치 제거 및 타겟 데이터에 로그 적용
@@ -42,7 +42,7 @@
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0b7cd5fd-a78d-4386-9db6-7fc4dd89066f"><img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/1fd0f3ae-6633-4f98-8670-83eefaf8df36">
 
 - 교차 검증을 통한 R2
-<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0881dd1d-b6ea-43d3-8d89-57c5eed35007">
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0f32dd38-1450-4985-99ca-d5576f516662">
 
 - Linear Regression으로 훈련 진행
 - train 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프
