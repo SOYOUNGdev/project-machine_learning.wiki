@@ -20,7 +20,7 @@
 (괜찮다고 판단하여 산점도 그려보고자 하였다.)  
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/c9391a70-215e-43cf-9efa-2dc7cda5d742">  
 
--> 2차원의 한계 상, 겹쳐져서 보이는 부분이 존재함을 확인했다.
+-> 2차원 특성 상, 겹쳐져서 보이는 부분이 존재함을 확인했다.
 - 3차원으로 차원 축소 진행, 훈련 및 테스트 데이터 프레임 확인  (pca_train_df | pca_test_df)  
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/18bdf787-f779-4630-abe3-41bd800e0e6e"><img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/73071ce9-eda5-4bdf-ab3d-8e6b400bd4b1">
 
@@ -28,7 +28,7 @@
 : 0.8744568763383298
 
 - 3차원 산점도 그래프 확인
-<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/015fc99b-5560-4478-9192-987c17e02b41">
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/8acb6aaf-583e-40e9-8f82-2bd38bcb1cd1">
 
 - 3차원으로 확인하니 겹침이 이전보다 나아진 것을 확인하였다. 이후, 파이프라인을 구축하여 모델을 훈련하였다.
 - 과적합 유무 판단 과정
@@ -41,12 +41,31 @@
    - 교차 검증을 통한 R2 score
    <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/bbf9d9ef-0827-4d7c-b707-454f252945f3">
 
-#### 📍 1275개의 feature들을 PCA 차원축소를 통해 2차원 및 3차원으로 축소해보았다.
+#### 📍1275개의 feature들을 PCA 차원축소를 통해 2차원 및 3차원으로 축소해보았다.
 - 2차원만 되어도 0.77 정도의 높은 보존율을 보였지만 산점도 그래프에서 겹치는 부분들이 조금 보였기에 차원을 늘려보았다.
-- 훈련 데이터와 검증 데이터의 점수차가 크게 나지 않고 교차검증을 통해 출력한 R2 score도 0.78~0.83정도인 것으로 보아 과적합된 모델은 아닌 것이라 판단된다. 
+- 훈련 데이터와 검증 데이터의 점수차가 크게 나지 않고 교차검증을 통해 출력한 R2 score도 0.78~0.83정도로 큰 차이가 없는 것으로 보아 과적합된 모델은 아닌 것이라 판단된다. 
 - 준수한 수준의 모델이 훈련되었음을 확인했다.
 
 | 점수           | 훈련 데이터 | 검증 데이터 |
 |------------------|-----------|----------------|
 | MSE              | 2.4740    | 2.3659         |
 | R2       | 0.8142    | 0.8248         |
+
+---
+
+### 🆕 [2 Cycle: pytorch 이용]
+
+1. 첫번째 사이클과 동일한 전처리 후, 3차원으로 차원 축소 진행
+2. pytorch이용하여 훈련 진행
+- [결과]  
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/48067a42-1984-47a2-9a1c-92d2da51d73b" width="850px">
+
+- [훈련 데이터 손실값| 테스트 데이터 손실값]
+
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/8ef33422-adab-4892-9e7a-60408c034df7" width="450px"><img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/9d9df61c-f4d1-479f-9e16-6fa11bc1eac5" width="450px">
+
+
+#### 📍2 Cycle
+- pytorch를 이용하여 훈련한 모델의 손실값이 sklearn으로 훈련한 모델보다 조금 더 높았다.  
+
+ 
