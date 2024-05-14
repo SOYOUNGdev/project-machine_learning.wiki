@@ -57,3 +57,25 @@
 - 테스트 데이터세트의 MSE평균: 0.11480501124997729
 
 #### 📍 여러 데이터 전처리를 한 뒤, 다시 훈련을 진행한 결과 MSE값의 차이가 많이 줄어든 것을 볼 수 있었다. 즉, 과적합이 많이 해소된 결과를 얻을 수 있었다.
+
+---
+
+### 🆕 [3 Cycle: pytorch 이용]
+
+1. 두번째 사이클과 동일한 전처리 후, pytorch를 이용하여 훈련 진행
+- epoch = 100000까지 / learning rate = 0.0001  
+
+- [결과]
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/5459252c-e595-4c88-8f28-d9c595fcd045" width="850px">
+
+- [훈련 데이터의 손실값 | 테스트 데이터의 손실값]
+
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/13dc9e23-2377-4896-8485-cfe8c6ef9363" width="450px"><img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/632d176e-8156-4dd3-a523-fd163cc5aa57" width=450px>
+
+#### 📍 60000번째 이후, 더 이상 손실값이 줄어들지 않는 것을 확인했다. 각 손실 값은 sklearn을 통해 훈련을 진행한 모델의 손실값과 거의 동일하였다.  
+
+| 데이터 세트 | 훈련 데이터 | 테스트 데이터 |
+|-------------|------------|--------------|
+|  PyTorch    | 0.1143     | 0.1148       |
+| scikit-learn | 0.11426   | 0.11480      |
+
