@@ -11,7 +11,7 @@
 
 ---
 
-#### 🆕 [1 Cycle]
+### 🆕 [1 Cycle]
 1. 선형 vs 비선형 판단
 - 타겟 데이터와 feature의 상관관계를 통해 알아보고자 하였다.
 
@@ -56,7 +56,7 @@
 
 ---
 
-#### 🆕 [2 Cycle: 이상치 제거]
+### 🆕 [2 Cycle: 이상치 제거]
 
 1. 표준화 진행
 2. 이상치 제거 후, 타겟 데이터 분포 확인
@@ -102,7 +102,7 @@
 
 ---
 
-#### 🆕 [3 Cycle: pytorch이용]
+### 🆕 [3 Cycle: pytorch이용]
 - 두 번째 사이클의 데이터 전처리 방식과 같이 전처리를 진행하고 pytorch 방식을 사용하여 loss값을 측정해보았다.
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/2444683b-474f-40ab-8870-c8e636bd0d0f">
 
