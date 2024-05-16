@@ -12,7 +12,13 @@
 ---
 
 ### 🆕 [1 Cycle]
-1. 선형 vs 비선형 판단
+0. 데이터 확인  
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/8c4d4b71-cb5b-420c-bfa6-20ec0ec23337)
+
+1. 결측치 및 중복행 확인  
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/3adec1d8-7d4d-4bfa-8792-0d67564ccad6)
+
+2. 선형 vs 비선형 판단
 - 타겟 데이터와 feature의 상관관계를 통해 알아보고자 하였다.
 
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/649e2f55-b50d-41fd-9929-05bec49974d1" width="450px"> <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/a050e16f-d6a4-4bb3-8a16-2948c12046b5" width="450px">
@@ -47,10 +53,11 @@
 - 교차 검증을 통한 R2 score
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/6f9f1c58-321d-450c-9cfd-a9e88ad75cd8">
 
-- 훈련 데이터세트의 R2 평균: 0.6900
-- 검증 데이터세트의 R2 평균: 0.3926
+- 훈련 데이터세트의 r2평균 : 0.5717315622087693
+- 검증 데이터세트의 r2평균 : 0.5306845690188071
+- 테스트 데이터세트의 r2평균 : 0.3753023631260969  
 
-#### 📍훈련과 검증 데이터 세트의 평균 수치 차이가 0.3정도이며, 교차 검증을 통한 R2 score가 감소와 증가를 반복하는 양상을 보인다.  
+#### 📍훈련과 검증 데이터 세트와 테스트 데이터 세트의 평균 수치 차이가 0.3정도이며, 교차 검증을 통한 R2 score가 감소와 증가를 반복하는 양상을 보인다.  
 따라서 과적합이 발생한 것이라 판단된다.  
 두번째 사이클에서는 데이터 전처리를 통해 비선형 데이터가 맞는지 다시 보고, 과적합을 해소해보고자 한다.
 
@@ -94,11 +101,12 @@
 - 교차 검증을 통한 R2 score
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/7f38a82f-d91d-4091-8fed-ab58f1d0da6c">
 
-- 훈련 데이터세트의 R2평균: 0.7570
-- 검증 데이터세트의 R2평균 : 0.5380
+- 훈련 데이터세트의 R2평균: 0.7394
+- 검증 데이터세트의 R2평균 : 0.5393
+- 테스트 데이터세트의 R2평균 : 0.5580
 
 #### 📍 훈련과 검증 데이터 세트의 평균 수치 차이가 0.2정도이며, 교차 검증을 통한 R2 score가 첫번째 사이클 때보다 폭이 적은 것을 확인했다.  
-과적합 아닌 모델이 잘 훈련되었다고 생각된다. 
+이전 사이클 보다 과적합이 해결된 모델이 잘 훈련되었다고 생각된다. 
 
 ---
 
