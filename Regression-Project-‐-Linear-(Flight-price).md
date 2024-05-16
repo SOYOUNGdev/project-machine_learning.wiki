@@ -17,6 +17,8 @@
 ### 🆕 [1 Cycle]
 1. 데이터 중복행 및 결측치 확인
 2. 불필요한 feature삭제 (flight, destination_city, source_city), 라벨 인코딩 진행  
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/2a019bee-3e44-429f-a3b2-9a25588fecc4)
+
 3. Linear Regression으로 훈련 진행  
 MSE: 48204787.4606, RMSE: 6942.9668, R2: 0.9062
 
