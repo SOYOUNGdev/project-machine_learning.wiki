@@ -101,11 +101,12 @@ R2: 0.8563
 
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/13dc9e23-2377-4896-8485-cfe8c6ef9363" width="450px"><img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/632d176e-8156-4dd3-a523-fd163cc5aa57" width=450px>
 
-#### 📍 60000번째 이후, 더 이상 손실값이 줄어들지 않는 것을 확인했다. 각 손실 값은 sklearn을 통해 훈련을 진행한 모델의 손실값과 거의 동일하였다.  
+
 
 | 데이터 세트 | 훈련 데이터 | 테스트 데이터 |
 |-------------|------------|--------------|
 |  PyTorch    | 0.1143     | 0.1148       |
 | scikit-learn | 0.11426   | 0.11480      |
+#### 📍 60000번째 이후, 더 이상 손실값이 줄어들지 않는 것을 확인했다. 각 손실 값은 sklearn을 통해 훈련을 진행한 모델의 손실값과 거의 동일하였다.  
 
-### 📍 항공편 예측 데이터 세트는 linear regression 모델이 가장 적합하다고 판단했다. 
+### 📍 최종 결론: 항공편 예측 데이터 세트는 linear regression 모델이 가장 적합하다고 판단했다. 
