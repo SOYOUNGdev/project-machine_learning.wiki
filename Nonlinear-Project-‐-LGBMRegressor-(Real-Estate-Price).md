@@ -101,6 +101,9 @@
 - 교차 검증을 통한 R2 score
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/7f38a82f-d91d-4091-8fed-ab58f1d0da6c">
 
+
+- 훈련 데이터세트의 MSE평균: 44.963848764922034  
+- 테스트 데이터세트의 MSE평균 : 44.08299982721048  
 - 훈련 데이터세트의 R2평균: 0.7394
 - 검증 데이터세트의 R2평균 : 0.5393
 - 테스트 데이터세트의 R2평균 : 0.5580
