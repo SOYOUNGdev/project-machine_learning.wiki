@@ -15,14 +15,35 @@
 
 
 ### 🆕 [1 Cycle]
-1. 라벨인코딩 (feature: class, departure_time, arrival_time, stop) 진행
+1. 데이터 중복행 및 결측치 확인
 2. 불필요한 feature삭제 (flight, destination_city, source_city)
-3. 원핫 인코딩 (feature: airline)
+3. Linear Regression으로 훈련 진행  
+MSE: 48204787.4606, RMSE: 6942.9668, R2: 0.9062
+
+- train 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프  
+MSE: 48205137.3360, RMSE: 6942.9920, R2: 0.9065
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/43a51ff5-2bf4-4026-ad2f-b30d32c998d4">
+
+- test 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프  
+MSE: 48204787.4606, RMSE: 6942.9668, R2: 0.9062
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/10c1db70-0c9a-4d4d-be7b-c5c4d19289cb">
+
+### 📍 대각선에서 멀리 떨어진 데이터의 분포가 많은 것으로 보아 예측성능이 높지 않다고 판단하였다.  
+다음 cycle에서 이상치 제거 및 타겟 데이터의 분포 확인을 통한 전처리를 다시 하고자 한다.  
+
+### 🆕 [2 Cycle]
+1. 데이터 중복행 및 결측치 확인
+2. 불필요한 feature삭제 (flight, destination_city, source_city)
+3. 다중 공산성 확인  
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/07e09f2a-67c0-41b3-a1f6-b5af6f665f23)
+
+4. 라벨인코딩 (feature: class, departure_time, arrival_time, stop) 진행
+5. 원핫 인코딩 (feature: airline)
 
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/c1515a95-4768-4aab-9371-fbf84e642d94">
 
 
-4. 이상치 제거 및 타겟 데이터에 로그 적용
+6. 이상치 제거 및 타겟 데이터에 로그 적용
 
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0b7cd5fd-a78d-4386-9db6-7fc4dd89066f"><img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/1fd0f3ae-6633-4f98-8670-83eefaf8df36">
 
@@ -34,15 +55,15 @@ MSE: 0.1148, RMSE: 0.3388, MSLE: 0.0012, RMSLE: 0.0343, R2: 0.8997
 
 2. 트리 모델로 훈련 진행  
 DecisionTreeRegressor  
-MSE: 49697876.6610, RMSE: 5449.5758, R2: 0.8422  
+R2: 0.8422  
 RandomForestRegressor  
-MSE: 52527126.0110, RMSE: 4746.2750, R2: 0.8562  
+R2: 0.8562  
 GradientBoostingRegressor  
-MSE: 57389009.8601, RMSE: 5233.4510, R2: 0.8467  
+R2: 0.8467  
 XGBRegressor  
-MSE: 49676232.9959, RMSE: 4435.7900, R2: 0.8617  
+R2: 0.8617  
 LGBMRegressor  
-MSE: 52480674.7132, RMSE: 4741.3790, R2: 0.8563  
+R2: 0.8563  
 
 #### 👍Linear Regression 적합하다고 판단.  
 
