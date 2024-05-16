@@ -54,9 +54,7 @@ MSE: 48204787.4606, RMSE: 6942.9668, R2: 0.9062
 
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0b7cd5fd-a78d-4386-9db6-7fc4dd89066f"><img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/1fd0f3ae-6633-4f98-8670-83eefaf8df36">
 
-- 교차 검증을 통한 R2
-<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0f32dd38-1450-4985-99ca-d5576f516662">
-
+[훈련 진행]
 1. Linear Regression으로 훈련 진행  
 MSE: 0.1148, RMSE: 0.3388, MSLE: 0.0012, RMSLE: 0.0343, R2: 0.8997  
 
@@ -82,6 +80,9 @@ R2: 0.8563
 - test 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프
    - MSE: 0.1148, RMSE: 0.3388, MSLE: 0.0012, RMSLE: 0.0343, R2: 0.8997
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/ffa2e597-c930-43a5-beba-f61e92e08c4b">
+
+- 교차 검증을 통한 R2
+<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0f32dd38-1450-4985-99ca-d5576f516662">
 
 - 훈련 데이터세트의 MSE평균: 0.11426600318016386
 - 테스트 데이터세트의 MSE평균: 0.11480501124997729
