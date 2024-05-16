@@ -14,7 +14,7 @@
 11) price: 티켓 가격  
 
 
-### 🆕 [1 Cycle: 데이터 전처리 다시]
+### 🆕 [1 Cycle]
 1. 라벨인코딩 (feature: class, departure_time, arrival_time, stop) 진행
 2. 불필요한 feature삭제 (flight, destination_city, source_city)
 3. 원핫 인코딩 (feature: airline)
