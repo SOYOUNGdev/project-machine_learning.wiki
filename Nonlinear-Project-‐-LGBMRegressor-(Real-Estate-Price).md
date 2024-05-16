@@ -1,4 +1,6 @@
 ### 부동산 가격 예측
+<img src="https://cdn.woodkorea.co.kr/news/photo/202307/74235_84692_1423.jpg">
+
 - 부동산 특성을 회귀분석하여, 부동산 가격을 예측한다. (비선형)
 
 1. transaction date: 거래 날짜
