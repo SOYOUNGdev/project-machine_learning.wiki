@@ -97,7 +97,7 @@ R2: 0.8563
 
 ---
 
-### 🆕 [2 Cycle: pytorch 이용]
+### 🆕 [3 Cycle: pytorch 이용]
 
 1. 두번째 사이클과 동일한 전처리 후, pytorch를 이용하여 훈련 진행
 - epoch = 100000까지 / learning rate = 0.0001  
