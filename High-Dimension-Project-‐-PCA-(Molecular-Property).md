@@ -1,6 +1,8 @@
 ### 원자 수준 시뮬레이션 데이터베이스에서 분자 특성 예측
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FOJ77j%2FbtroAA5hsZP%2FwcluiGPbZ0kLKEk6lCgLe0%2Fimg.jpg" width="600px">
+
 - 1275개의 분자 특징을 회귀분석하여, 원자화 에너지를 예측한다. (고차원 데이터 - PCA 차원축소)
-- 첫 번째 열(X1): 데이터 인덱스
+- 첫  번째 열(X1): 데이터 인덱스
 - 처음 1275개의 열: 분자 특징으로 작용하는 쿨롱 행렬의 항목
 - 1276번째 열: 분자 구조가 얻어지는 Pubchem Id
 - 1277번째 열: Quantum Espresso 패키지를 사용한 시뮬레이션을 통해 계산된 원자화 에너지
