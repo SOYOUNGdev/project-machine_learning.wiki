@@ -29,8 +29,23 @@
 - 교차 검증을 통한 R2
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0f32dd38-1450-4985-99ca-d5576f516662">
 
-- Linear Regression으로 훈련 진행  
+1. Linear Regression으로 훈련 진행  
 MSE: 0.1148, RMSE: 0.3388, MSLE: 0.0012, RMSLE: 0.0343, R2: 0.8997  
+
+2. 트리 모델로 훈련 진행  
+DecisionTreeRegressor  
+MSE: 49697876.6610, RMSE: 5449.5758, R2: 0.8422  
+RandomForestRegressor  
+MSE: 52527126.0110, RMSE: 4746.2750, R2: 0.8562  
+GradientBoostingRegressor  
+MSE: 57389009.8601, RMSE: 5233.4510, R2: 0.8467  
+XGBRegressor  
+MSE: 49676232.9959, RMSE: 4435.7900, R2: 0.8617  
+LGBMRegressor  
+MSE: 52480674.7132, RMSE: 4741.3790, R2: 0.8563  
+
+#### 👍Linear Regression 적합하다고 판단.  
+
 
 - train 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프
    - MSE: 0.1143, RMSE: 0.3380, MSLE: 0.0012, RMSLE: 0.0342, R2: 0.9003
