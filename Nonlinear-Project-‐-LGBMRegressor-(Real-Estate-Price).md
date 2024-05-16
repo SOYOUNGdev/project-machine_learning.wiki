@@ -54,10 +54,10 @@
 
 - 교차 검증을 통한 R2 score
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/6f9f1c58-321d-450c-9cfd-a9e88ad75cd8">
-
-- 훈련 데이터세트의 r2평균 : 0.5717315622087693
-- 검증 데이터세트의 r2평균 : 0.5306845690188071
-- 테스트 데이터세트의 r2평균 : 0.3753023631260969  
+ 
+- 훈련 데이터세트의 r2평균 : 0.5717  
+- 검증 데이터세트의 r2평균 : 0.5306  
+- 테스트 데이터세트의 r2평균 : 0.3753  
 
 #### 📍훈련과 검증 데이터 세트와 테스트 데이터 세트의 평균 수치 차이가 0.3정도이며, 교차 검증을 통한 R2 score가 감소와 증가를 반복하는 양상을 보인다.  
 따라서 과적합이 발생한 것이라 판단된다.  
@@ -94,23 +94,65 @@
 - 첫번째 사이클에서 가장 높은 점수를 보였던 RF모델의 R2 score가 소폭 상승한 것을 확인했다.
 
 5. 과적합 유무 판단 과정
-- 훈련 데이터의 실제값과 예측값 산점도 그래프
-<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/c00cbac3-539c-41b4-bbab-5b6b03001fcb">
 
-- 훈련 데이터의 실제값과 예측값 산점도 그래프
-<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/795d0eb6-8296-4301-b6b3-b4422e7f89e2">
+
+- 훈련 데이터의 실제값과 예측값 산점도 그래프  
+
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/69002a48-3374-4f20-b0f9-8b6671ad7b52)
+
+- 테스트 데이터의 실제값과 예측값 산점도 그래프  
+
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/bb6367f4-6393-45f2-ab42-daad465d8aa4)
+
 
 - 교차 검증을 통한 R2 score
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/7f38a82f-d91d-4091-8fed-ab58f1d0da6c">
 
-- 훈련 데이터세트의 MSE평균: 31.6099  
-- 검증 데이터세트의 MSE평균 : 37.0799    
-- 훈련 데이터세트의 R2평균: 0.7394
-- 검증 데이터세트의 R2평균 : 0.5393
-- 테스트 데이터세트의 R2평균 : 0.5580
+- 훈련 데이터세트의 r2평균 : 0.7394591204537783
+- 검증 데이터세트의 r2평균 : 0.25890569335134306
+- 테스트 데이터세트의 r2평균 : 0.5293362284268305
 
-#### 📍 훈련과 검증 데이터 세트의 평균 수치 차이가 0.2정도이며, 교차 검증을 통한 R2 score가 첫번째 사이클 때보다 폭이 적은 것을 확인했다.  
-이전 사이클 보다 과적합이 해결된 모델이 잘 훈련되었다고 생각된다. 
+#### 📍 검증 데이터 세트의 수치가 훈련 데이터 세트의 수치보다 낮은 성능을 보인다. 이를 통해 과적합 가능성이 있을 것이라 판단하였다.  
+ Rasso/Lidge를 통해 과적합을 해소해 보고자 한다.
+
+### 🤔 Lasso vs Ridge
+ OLS를 통해 다중 공산성을 확인해본 뒤, Lasso와 Ridge 중 어떤 방법을 사용할지 선택하고자 한다.  
+- 특성 선택이 필요한 경우: 다중공선성이 심한 특성들 중에서 특정 특성을 선택하여 모델을 더 간단하게 만들어야 한다면 Lasso 회귀를 사용합니다.  
+- 모든 특성을 보존하면서 규제가 필요한 경우: 모든 특성을 유지하면서 다중공선성을 줄이고 모델의 일반화 성능을 향상시키고자 한다면 Ridge 회귀를 사용합니다.
+
+1. OLS 확인  
+
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/35cf26fb-a544-44bd-8d8f-719fc36083c5)
+
+2. 다중 공산성 확인   
+
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/52a33cb2-005b-4e5e-a0b2-ca6218635e1b)
+
+#### 다중공산성이 매우 큰 feature들이 존재함을 확인했다. 
+특정 특성을 선택하여 모델을 더 간단하게 만들기 위한 Lasso 회귀를 사용하기로 한다.  
+
+- 규제 없이(alpha=1, max_iter=10000000)  
+MSE: 27.5930, RMSE: 5.2529, MSLE: 0.0192, RMSLE: 0.1385, R2: 0.7322  
+
+- 규제 적용(alpha=10, max_iter=10000000)  
+MSE: 29.4940, RMSE: 5.4308, MSLE: 0.0198, RMSLE: 0.1409, R2: 0.7137
+
+#### 과적합 판단을 위한 과정
+1. 훈련 데이터의 실제값과 예측값 산점도 그래프
+
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/e3db21f9-f37b-46d8-9136-db6ed304393e)  
+
+2. 테스트 데이터의 실제값과 예측값 산점도 그래프
+
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/b7115136-b330-4b5d-8292-c69b55c07de7)
+
+
+훈련 데이터세트의 r2평균 : 0.5902  
+검증 데이터세트의 r2평균 : 0.3878  
+테스트 데이터세트의 r2평균 : 0.4515  
+
+### 📍 규제를 강화하기 전과 후의 R2 score를 비교해보았을 때, 강화 후 과적합이 비교적 많이 해소된 것을 볼 수 있었다.  
+따라서 해당 데이터는 Lasso를 통해 과적합이 해소되고 더 일반화되었다고 판단하였다.  
 
 ---
 
