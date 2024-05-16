@@ -16,7 +16,7 @@
 
 ### 🆕 [1 Cycle]
 1. 데이터 중복행 및 결측치 확인
-2. 불필요한 feature삭제 (flight, destination_city, source_city)
+2. 불필요한 feature삭제 (flight, destination_city, source_city), 라벨 인코딩 진행  
 3. Linear Regression으로 훈련 진행  
 MSE: 48204787.4606, RMSE: 6942.9668, R2: 0.9062
 
@@ -34,10 +34,10 @@ MSE: 48204787.4606, RMSE: 6942.9668, R2: 0.9062
 ### 🆕 [2 Cycle]
 1. 데이터 중복행 및 결측치 확인
 2. 불필요한 feature삭제 (flight, destination_city, source_city)
-3. 다중 공산성 확인  
+3. 라벨인코딩 (feature: class, departure_time, arrival_time, stop) 진행  
+4. 다중 공산성 확인  
 ![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/07e09f2a-67c0-41b3-a1f6-b5af6f665f23)
 
-4. 라벨인코딩 (feature: class, departure_time, arrival_time, stop) 진행
 5. 원핫 인코딩 (feature: airline)
 
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/c1515a95-4768-4aab-9371-fbf84e642d94">
