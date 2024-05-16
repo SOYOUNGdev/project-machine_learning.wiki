@@ -1,4 +1,6 @@
 ### 심장병 예측
+<img src="https://www.hkn24.com/news/photo/202110/322253_189701_341.jpg" width="600px">
+
 - 심장병의 특성을 회귀분석하여, 향후 10년간 심장병의 발병을 예측한다. (분류-logistic regression / 차원 축소)
 
 1. male: 성별
