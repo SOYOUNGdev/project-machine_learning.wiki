@@ -13,23 +13,8 @@
 10) days_left: 예약일 - 여행일  
 11) price: 티켓 가격  
 
-### 🆕 [1 Cycle]
-- Linear Regression으로 훈련 진행
-- train 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프
-<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/43a51ff5-2bf4-4026-ad2f-b30d32c998d4">
 
-- test 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프
-<img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/10c1db70-0c9a-4d4d-be7b-c5c4d19289cb">
-
-- 훈련 데이터세트의 MSE평균: 48209104.80567177
-- 테스트 데이터세트의 MSE평균: 48217849.11845022
-
-#### 📍 훈련 데이터와 테스트 데이터의 MSE 수치 차이가 큰 것을 보아, 과적합이 발생했을 가능성이 높아보인다.   
-다음 cycle에서 이상치 제거 및 타겟 데이터의 분포 확인을 통한 전처리를 다시 하고자 한다.
-
----
-
-### 🆕 [2 Cycle: 데이터 전처리 다시]
+### 🆕 [1 Cycle: 데이터 전처리 다시]
 1. 라벨인코딩 (feature: class, departure_time, arrival_time, stop) 진행
 2. 불필요한 feature삭제 (flight, destination_city, source_city)
 3. 원핫 인코딩 (feature: airline)
@@ -44,7 +29,9 @@
 - 교차 검증을 통한 R2
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0f32dd38-1450-4985-99ca-d5576f516662">
 
-- Linear Regression으로 훈련 진행
+- Linear Regression으로 훈련 진행  
+MSE: 0.1148, RMSE: 0.3388, MSLE: 0.0012, RMSLE: 0.0343, R2: 0.8997  
+
 - train 데이터 세트의 실제값과 예측값을 나타낸 산점도 그래프
    - MSE: 0.1143, RMSE: 0.3380, MSLE: 0.0012, RMSLE: 0.0342, R2: 0.9003
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/e403552c-5515-448e-85ec-1d37284ea578">
@@ -56,11 +43,17 @@
 - 훈련 데이터세트의 MSE평균: 0.11426600318016386
 - 테스트 데이터세트의 MSE평균: 0.11480501124997729
 
-#### 📍 여러 데이터 전처리를 한 뒤, 다시 훈련을 진행한 결과 MSE값의 차이가 많이 줄어든 것을 볼 수 있었다. 즉, 과적합이 많이 해소된 결과를 얻을 수 있었다.
+- 훈련 데이터세트의 r2평균 : 0.9064781146065988
+- 검증 데이터세트의 r2평균 : 0.9057634142258774
+- 테스트 데이터세트의 r2평균 : 0.9061732579595706
+
+
+#### 📍 여러 데이터 전처리를 한 뒤, 다시 훈련을 진행한 결과 MSE값의 차이가 적고 훈련/검증/테스트 데이터 세트의 R2 score차이도 작은 것을 확인했다. 
+과적합이 없는 준수한 성능의 모델이 훈련되었다고 판단했다.    
 
 ---
 
-### 🆕 [3 Cycle: pytorch 이용]
+### 🆕 [2 Cycle: pytorch 이용]
 
 1. 두번째 사이클과 동일한 전처리 후, pytorch를 이용하여 훈련 진행
 - epoch = 100000까지 / learning rate = 0.0001  
