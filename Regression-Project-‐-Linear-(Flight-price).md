@@ -15,7 +15,12 @@
 
 
 ### 🆕 [1 Cycle]
-1. 데이터 중복행 및 결측치 확인
+0. 데이터 확인  
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/09269d04-9988-42ef-bdbc-c20aa25bf95f)
+
+1. 데이터 중복행 및 결측치 확인  
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/f3257373-5f7d-4e4e-b26f-889d7f7e876a)
+
 2. 불필요한 feature삭제 (flight, destination_city, source_city), 라벨 인코딩 진행  
 ![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/2a019bee-3e44-429f-a3b2-9a25588fecc4)
 
