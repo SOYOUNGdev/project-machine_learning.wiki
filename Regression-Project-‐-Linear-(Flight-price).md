@@ -50,7 +50,7 @@ MSE: 48204787.4606, RMSE: 6942.9668, R2: 0.9062
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/c1515a95-4768-4aab-9371-fbf84e642d94">
 
 
-6. 이상치 제거 및 타겟 데이터에 로그 적용
+6. 예측 정확도를 높이기 위한 이상치 제거 및 타겟 데이터에 로그 적용
 
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/0b7cd5fd-a78d-4386-9db6-7fc4dd89066f"><img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/1fd0f3ae-6633-4f98-8670-83eefaf8df36">
 
