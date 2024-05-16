@@ -32,6 +32,17 @@
 4. 훈련 결과 확인
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/81027d3e-bdf7-4f04-beb5-67a1b23d0518">
 
+#### 🤔 현재 모델에서의 정밀도 vs 재현율
+
+>True Positive (TP): 모델이 심장병을 심장병으로 올바르게 분류한 경우   
+False Positive (FP): 모델이 정상을 심장병으로 잘못 분류한 경우(error I)  
+True Negative (TN): 모델이 정상을 정상으로 올바르게 분류한 경우  
+False Negative (FN): 모델이 심장병을 정상으로 잘못 분류한 경우(error II)   
+
+>정밀도 (Precision): 모델이 심장병으로 예측했을 때, 실제로 심장병인 비율을 나타낸다.   
+재현율 (Recall): 실제 심장병인 환자 중에서 모델이 심장병을 정확히 예측한 환자의 비율을 나타낸다. 즉, 모델이 심장병을 얼마나 놓치지 않고 예측했는지를 의미한다.
+>> 👉 error II이 error I보다 훨씬 나쁘다! 따라서, Threshold(임계치)를 낮춰 재현율(Recall)을 높이는 것이 적합하다.
+
 - 임계치 조정 전, 정밀도/재현율 그래프 확인
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/e8065254-a0cb-43c0-b020-f95e13d1f316" width="600px;">
 
@@ -67,16 +78,7 @@
 #### 📍 정밀도와 F1 score의 수치가 많이 낮은 것을 확인했다. 
 임계치 조정을 통해 성능을 조정해보기로 한다.  
 
-#### 🤔 현재 모델에서의 정밀도 vs 재현율
 
->True Positive (TP): 모델이 심장병을 심장병으로 올바르게 분류한 경우   
-False Positive (FP): 모델이 정상을 심장병으로 잘못 분류한 경우(error I)  
-True Negative (TN): 모델이 정상을 정상으로 올바르게 분류한 경우  
-False Negative (FN): 모델이 심장병을 정상으로 잘못 분류한 경우(error II)   
-
->정밀도 (Precision): 모델이 심장병으로 예측했을 때, 실제로 심장병인 비율을 나타낸다.   
-재현율 (Recall): 실제 심장병인 환자 중에서 모델이 심장병을 정확히 예측한 환자의 비율을 나타낸다. 즉, 모델이 심장병을 얼마나 놓치지 않고 예측했는지를 의미한다.
->> 👉 error II이 error I보다 훨씬 나쁘다! 따라서, Threshold(임계치)를 낮춰 재현율(Recall)을 높이는 것이 적합하다.
 
 3. 임계치 조정 전, 임계치에 따른 정밀도/재현율 그래프 확인  
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/c034d268-f0a6-412d-9c8c-5d75e301c18c" width="600px"> 
