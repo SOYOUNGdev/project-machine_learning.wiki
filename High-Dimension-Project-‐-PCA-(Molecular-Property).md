@@ -10,17 +10,22 @@
 ---
 
 ### 🆕 [1 Cycle]
+0. 데이터 확인  
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/14b9bc6a-2609-443f-ab91-c3f970e9795b)
 
 1. 데이터 전처리
 - 불필요한 feature 삭제
-- 결측치 및 중복행 확인 후 처리
+- 결측치 및 중복행 확인 후 처리  
+
+![image](https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/91f1fc83-3314-4800-a591-66e47a6e80bb)
+
 
 2. 회귀이므로 PCA 사용하여 차원 축소 진행
 - 2차원 먼저 진행 후, 훈련 및 테스트 데이터 프레임 확인  (pca_train_df | pca_test_df)  
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/b2264ac2-a674-4895-9773-ef14feed6a9b"> <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/94b9c1b3-38e1-4f3b-821b-fd4c2f441ecd">
 
 - 보존율 확인
-: 0.7720539277233593
+: 0.7720  
 (괜찮다고 판단하여 산점도 그려보고자 하였다.)  
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/c9391a70-215e-43cf-9efa-2dc7cda5d742">  
 
@@ -29,7 +34,7 @@
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/18bdf787-f779-4630-abe3-41bd800e0e6e"><img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/73071ce9-eda5-4bdf-ab3d-8e6b400bd4b1">
 
 - 보존율 확인
-: 0.8744568763383298
+: 0.8744
 
 - 3차원 산점도 그래프 확인
 <img src="https://github.com/SOYOUNGdev/project-machine_learning/assets/115638411/8acb6aaf-583e-40e9-8f82-2bd38bcb1cd1">
@@ -77,4 +82,4 @@
 |  PyTorch    | 3.8641     | 3.4460      |
 | scikit-learn | 2.4740    | 2.3659   |  
 
-### 📍 결론: 해당 데이터 세트는 PCA를 이용하여 3차원으로 차원 축소를 진행한 모델이 가장 적합하다고 판단했다.  
+### 📍 결론: 해당 데이터 세트는 PCA를 이용하여 3차원으로 차원 축소를 진행하고 sklearn으로 훈련한 모델이 가장 적합하다고 판단했다.  
