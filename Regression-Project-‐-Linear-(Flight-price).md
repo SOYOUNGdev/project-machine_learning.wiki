@@ -1,4 +1,6 @@
 ### 항공편 가격 예측
+<img src="https://images.chosun.com/resizer/sk7c2RqKSC-I7sHhqtwn0wB6JWs=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/CP2YZVF3O4CH6QK4LAWJUES4ZE.jpg">
+
 - 항공의 특성을 회귀분석하여, 항공편의 가격을 예측한다. (선형)
 
 1) airline: 항공사 이름. 6개의 서로 다른 항공사가 있는 범주형  
